@@ -1,4 +1,4 @@
-# Information-Security-and-Privacy-6813
+# Implementation of a Defensive Security System
 Developed exploit cases against insecure reference monitors to analyze firmware integrity failures and denial-of-service vulnerabilities in IoT-style systems.
 
 
